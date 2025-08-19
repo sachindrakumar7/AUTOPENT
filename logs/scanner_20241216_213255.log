@@ -1,0 +1,77 @@
+2024-12-16 21:35:03,020 - INFO - Detected encoding: ascii
+2024-12-16 21:35:04,387 - INFO - Detected encoding: ascii
+2024-12-16 21:35:06,135 - INFO - Detected encoding: utf-8
+2024-12-16 21:35:06,900 - INFO - Detected encoding: ascii
+2024-12-16 21:35:09,391 - INFO - Detected encoding: ascii
+2024-12-16 21:35:10,554 - INFO - Detected encoding: ascii
+2024-12-16 21:35:11,433 - INFO - Detected encoding: ascii
+2024-12-16 21:35:12,392 - INFO - Detected encoding: ascii
+2024-12-16 21:35:13,274 - INFO - Detected encoding: ascii
+2024-12-16 21:35:14,321 - INFO - Detected encoding: ascii
+2024-12-16 21:35:15,392 - ERROR - HTTP error occurred while crawling http://testphp.vulnweb.com/styles.css: 404 Client Error: Not Found for url: http://testphp.vulnweb.com/styles.css
+2024-12-16 21:35:16,459 - INFO - Detected encoding: ascii
+2024-12-16 21:35:18,555 - INFO - Detected encoding: ascii
+2024-12-16 21:35:19,513 - INFO - Detected encoding: ascii
+2024-12-16 21:35:22,747 - INFO - Detected encoding: ascii
+2024-12-16 21:35:23,861 - INFO - Detected encoding: ascii
+2024-12-16 21:35:24,930 - INFO - Detected encoding: ascii
+2024-12-16 21:35:26,506 - ERROR - HTTP error occurred while crawling http://testphp.vulnweb.com/privacy.php: 404 Client Error: Not Found for url: http://testphp.vulnweb.com/privacy.php
+2024-12-16 21:35:27,602 - INFO - Detected encoding: ascii
+2024-12-16 21:35:28,667 - ERROR - HTTP error occurred while crawling http://testphp.vulnweb.com/images/1.jpg: 404 Client Error: Not Found for url: http://testphp.vulnweb.com/images/1.jpg
+2024-12-16 21:35:29,802 - ERROR - HTTP error occurred while crawling http://testphp.vulnweb.com/Details/network-attached-storage-dlink/1/: 404 Client Error: Not Found for url: http://testphp.vulnweb.com/Details/network-attached-storage-dlink/1/
+2024-12-16 21:35:31,623 - ERROR - HTTP error occurred while crawling http://testphp.vulnweb.com/images/2.jpg: 404 Client Error: Not Found for url: http://testphp.vulnweb.com/images/2.jpg
+2024-12-16 21:35:33,227 - ERROR - HTTP error occurred while crawling http://testphp.vulnweb.com/Details/web-camera-a4tech/2/: 404 Client Error: Not Found for url: http://testphp.vulnweb.com/Details/web-camera-a4tech/2/
+2024-12-16 21:35:34,630 - ERROR - HTTP error occurred while crawling http://testphp.vulnweb.com/images/3.jpg: 404 Client Error: Not Found for url: http://testphp.vulnweb.com/images/3.jpg
+2024-12-16 21:35:36,953 - ERROR - HTTP error occurred while crawling http://testphp.vulnweb.com/Details/color-printer/3/: 404 Client Error: Not Found for url: http://testphp.vulnweb.com/Details/color-printer/3/
+2024-12-16 21:35:39,916 - INFO - Detected encoding: ascii
+2024-12-16 21:35:42,877 - INFO - Detected encoding: ascii
+2024-12-16 21:35:45,724 - INFO - Detected encoding: utf-8
+2024-12-16 21:35:47,181 - INFO - Detected encoding: ascii
+2024-12-16 21:35:48,909 - INFO - Detected encoding: ascii
+2024-12-16 21:35:50,370 - INFO - Detected encoding: ascii
+2024-12-16 21:35:51,777 - INFO - Detected encoding: utf-8
+2024-12-16 21:35:53,371 - INFO - Detected encoding: utf-8
+2024-12-16 21:35:54,227 - INFO - Detected encoding: ascii
+2024-12-16 21:35:55,170 - INFO - Detected encoding: utf-8
+2024-12-16 21:35:56,209 - INFO - Detected encoding: utf-8
+2024-12-16 21:35:57,260 - INFO - Detected encoding: ascii
+2024-12-16 21:35:58,441 - INFO - Detected encoding: utf-8
+2024-12-16 21:35:59,559 - INFO - Detected encoding: utf-8
+2024-12-16 21:36:00,452 - INFO - Detected encoding: ascii
+2024-12-16 21:36:02,103 - INFO - Detected encoding: utf-8
+2024-12-16 21:36:03,747 - INFO - Detected encoding: utf-8
+2024-12-16 21:36:05,783 - INFO - Detected encoding: ascii
+2024-12-16 21:36:07,867 - INFO - Detected encoding: utf-8
+2024-12-16 21:36:09,631 - INFO - Detected encoding: utf-8
+2024-12-16 21:36:11,022 - INFO - Detected encoding: ascii
+2024-12-16 21:36:12,865 - INFO - Detected encoding: utf-8
+2024-12-16 21:36:14,855 - INFO - Detected encoding: utf-8
+2024-12-16 21:36:15,644 - INFO - Detected encoding: ascii
+2024-12-16 21:36:16,521 - INFO - Detected encoding: ascii
+2024-12-16 21:36:17,317 - INFO - Detected encoding: ascii
+2024-12-16 21:36:18,975 - INFO - Detected encoding: utf-8
+2024-12-16 21:36:20,626 - INFO - Detected encoding: utf-8
+2024-12-16 21:36:21,773 - INFO - Detected encoding: ascii
+2024-12-16 21:36:23,383 - INFO - Detected encoding: ascii
+2024-12-16 21:36:24,360 - INFO - Detected encoding: ascii
+2024-12-16 21:36:25,857 - INFO - Detected encoding: ascii
+2024-12-16 21:36:26,778 - INFO - Detected encoding: ascii
+2024-12-16 21:36:27,681 - INFO - Detected encoding: ascii
+2024-12-16 21:36:28,629 - INFO - Detected encoding: ascii
+2024-12-16 21:36:29,861 - INFO - Detected encoding: ascii
+2024-12-16 21:36:30,678 - INFO - Detected encoding: ascii
+2024-12-16 21:36:31,464 - INFO - Detected encoding: ascii
+2024-12-16 21:36:32,436 - INFO - Detected encoding: ascii
+2024-12-16 21:36:33,327 - INFO - Detected encoding: ascii
+2024-12-16 21:36:34,778 - INFO - Detected encoding: ascii
+2024-12-16 21:36:43,162 - INFO - Detected encoding: ascii
+2024-12-16 21:36:45,249 - INFO - Detected encoding: ascii
+2024-12-16 21:36:47,345 - INFO - Detected encoding: ascii
+2024-12-16 21:36:48,665 - INFO - Detected encoding: ascii
+2024-12-16 21:36:49,391 - INFO - Detected encoding: ascii
+2024-12-16 21:36:50,510 - INFO - Detected encoding: ascii
+2024-12-16 21:36:51,577 - INFO - Detected encoding: ascii
+2024-12-16 21:36:52,798 - INFO - Detected encoding: ascii
+2024-12-16 21:36:53,924 - INFO - Detected encoding: ascii
+2024-12-16 21:36:54,834 - INFO - Detected encoding: ascii
+2024-12-16 21:36:57,418 - INFO - Detected encoding: ascii
